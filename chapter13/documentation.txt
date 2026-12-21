@@ -1,0 +1,43 @@
+﻿Chapter 13 Final Project 
+Name: Ferdinand Eugenio 
+GitHub Repository URL: https://github.com/ferdware/webd166/tree/main/chapter13
+
+
+Database — What did you import and test? 
+I used the “myquotes” database and the quotes table. I then imported the starter SQL “webd166_final_quotes.sql” that contained the starter quotes.
+
+
+Variables — Where did you assign and display your name? 
+I assigned my full name to $name in includes/functions.php. The shared footer displays it using escape_html().
+
+
+Code comments — What did you change and comment on? 
+I added comments explaining my name variable, visitor cookie, word filter, footer navigation, and favorites array.
+
+
+Strings — How did you handle BADWORD in both files? 
+In add_quote.php and edit_quote.php, I used preg_replace() to replace BADWORD with seven asterisks before saving the quotation. The “i” modifier makes the replacement case-insensitive.
+
+
+Control structures — How does the Login/Logout link change? 
+The footer uses if/else and is_administrator() to check the administrator session value. Logged-in administrators see the management links and Logout. Other visitors see Login.
+
+
+Arrays — How did you build and display $results? 
+I started with an empty $results array. A while loop uses mysqli_fetch_assoc() to retrieve each favorite quotation and  add it to the array. A foreach loop displays the quotations and sources in table rows. I used escape_html() for the values.
+
+
+Cookies and sessions — How did you test each? 
+The webd166 cookie contains FERDINAND WAS HERE and uses time() + 3600 to expire after one hour. 
+
+
+Functions — How did you display the current year? 
+I used date('Y') in the shared footer so PHP generates the current year automatically.
+
+
+Testing — Which features worked? What did you fix? 
+So far all features worked 
+
+
+What have I learned:
+Taking Beginning PHP & SQL helped me understand how PHP and MySQL work together to create a dynamic website. I learned how forms send information to PHP. SQL queries retrieve records from the database. They can also add records, edit them and delete them. The project helped me understand the difference between cookies and sessions as well. Arrays and loops display multiple quotations. Shared templates reuse the same header and footer across pages. Bringing these concepts together showed me how the individual lessons connect. Each lesson was one piece of a working application.
